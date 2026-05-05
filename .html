@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee Shop Menu</title>
+  <link rel="5stylesheet" href=".css">
+</head>
+<body>
+  <section class="page">
+    <nav class="site-nav">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <header class="hero" id="home">
+      <span class="badge">Coffee Shop Menu</span>
+      <h1>Warm Sips & Sweet Refreshments</h1>
+      <p class="motto">“Brewing comfort, one cup at a time.”</p>
+      <p>Explore our curated selection of latte classics, creamy milk teas, and refreshing beverages — all priced in Philippine pesos (₱).</p>
+      <button id="available-orders-btn">Available Orders</button>
+    </header>
+
+    <div id="order-section" style="display:none;">
+      <button id="place-order-btn">Place Order</button>
+      <p><strong>Estimated prep time:</strong> 5–7 minutes for most drinks, 8–10 minutes for specialty blends and iced beverages.</p>
+    </div>
+
+    <div class="menu-grid" id="menu">
+      <article class="menu-card">
+        <h2>Latte Collection</h2>
+        <p>Velvety lattes brewed to perfection with fresh milk, espresso, and gentle flavor twists.</p>
+        <ul class="menu-list">
+          <li class="menu-item">
+            <div>
+              <strong>Classic Cafe Latte</strong>
+              <span>Espresso with steamed milk and silky foam.</span>
+            </div>
+            <div class="price">₱120</div>
+          </li>
+          <li class="menu-item">
+            <div>
+              <strong>Vanilla Latte</strong>
+              <span>Sweet vanilla syrup blended with rich espresso.</span>
+            </div>
+            <div class="price">₱140</div>
+          </li>
+          <li class="menu-item">
+            <div>
+              <strong>Caramel Latte</strong>
+              <span>Buttery caramel and espresso with steamed milk.</span>
+            </div>
+            <div class="price">₱145</div>
+          </li>
+          <li class="menu-item">
+            <div>
+              <strong>Hazelnut Latte</strong>
+              <span>If you love nutty sweetness with every sip.</span>
+            </div>
+            <div class="price">₱150</div>
+          </li>
+          <li class="menu-item">
+            <div>
+              <strong>Mocha Latte</strong>
+              <span>Chocolate and espresso unite for a decadent treat.</span>
+            </div>
+            <div class="price">₱155</div>
+          </li>
+        </ul>
+      </article>
+
+      <article class="menu-card">
+        <h2>Milk Tea Favorites</h2>
+        <p>Milk tea flavors made creamy and refreshing with chewy pearls or jelly add-ons.</p>
+        <ul class="menu-list">
+          <li class="menu-item">
+            <div>
+              <strong>Classic Milk Tea</strong>
+              <span>Black tea with milk and a hint of caramel sweetness.</span>
+            </div>
+            <div class="price">₱100</div>
+          </li>
+          <li class="menu-item">
+            <div>
+              <strong>Brown Sugar Milk Tea</strong>
+              <span>Rich brown sugar syrup swirled with fresh milk tea.</span>
+            </div>
+            <div class="price">₱120</div>
+          </li>
+          <li class="menu-item">
+            <div>
+              <strong>Matcha Milk Tea</strong>
+              <span>Earthy Japanese matcha and creamy milk.</span>
+            </div>
+            <div class="price">₱140</div>
+          </li>
+          <li class="menu-item">
+            <div>
+              <strong>Okinawa Milk Tea</strong>
+              <span>Dark sugar flavor paired with smooth milk tea.</span>
+            </div>
+            <div class="price">₱145</div>
+          </li>
+          <li class="menu-item">
+            <div>
+              <strong>Taro Milk Tea</strong>
+              <span>Sweet purple taro blended into a creamy milk tea.</span>
+            </div>
+            <div class="price">₱150</div>
+          </li>
+        </ul>
+      </article>
+
+      <article class="menu-card">
+        <h2>Refreshments</h2>
+        <p>Non-coffee beverages for cooler, fruity, and sparkling moments.</p>
+        <ul class="menu-list">
+          <li class="menu-item">
+            <div>
+              <strong>Black Coffee</strong>
+              <span>Freshly brewed and elegantly simple.</span>
+            </div>
+            <div class="price">₱90</div>
+          </li>
+          <li class="menu-item">
+            <div>
+              <strong>Iced Americano</strong>
+              <span>Espresso shots over cold water and ice.</span>
+            </div>
+            <div class="price">₱100</div>
+          </li>
+          <li class="menu-item">
+            <div>
+              <strong>Chocolate Frappe</strong>
+              <span>Blended chocolate, milk, and whipped cream.</span>
+            </div>
+            <div class="price">₱155</div>
+          </li>
+          <li class="menu-item">
+            <div>
+              <strong>Strawberry Lemonade</strong>
+              <span>Bright and fruity with a refreshing citrus kick.</span>
+            </div>
+            <div class="price">₱115</div>
+          </li>
+          <li class="menu-item">
+            <div>
+              <strong>Cold Brew</strong>
+              <span>Smooth, low-acid cold brew coffee served chilled.</span>
+            </div>
+            <div class="price">₱130</div>
+          </li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="footer" id="contact">
+      <p>All prices listed are in Philippine pesos (₱). Enjoy your drink!</p>
+    </div>
+  </section>
+
+  <script>
+    document.getElementById('available-orders-btn').addEventListener('click', function() {
+      const orderSection = document.getElementById('order-section');
+      orderSection.style.display = orderSection.style.display === 'none' ? 'block' : 'none';
+    });
+  </script>
+</body>
+</html>
